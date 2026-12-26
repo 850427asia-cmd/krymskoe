@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://krymskoe.us.kg/sitemap.xml
+Sitemap: https://krymskoe.dpdns.org/sitemap.xml
